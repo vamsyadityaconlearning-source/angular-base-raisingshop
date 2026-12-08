@@ -1,0 +1,30 @@
+.flavour-selection {
+  max-width: 720px;
+  margin: 24px auto;
+}
+
+.flavour-selection > p {
+  text-align: center;
+}
+
+.flavour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.flavour-grid label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flavour-grid input {
+  width: 72px;
+  padding: 8px;
+}
+
+.form-error {
+  color: #b00020;
+}

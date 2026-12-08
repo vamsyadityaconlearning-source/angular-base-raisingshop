@@ -1,0 +1,17 @@
+<section class="ice-cream-order">
+  <nav mat-tab-nav-bar aria-label="Ice cream purchase steps">
+    <a mat-tab-link
+       [routerLink]="['choose-base']"
+       routerLinkActive #baseLink="routerLinkActive"
+       [active]="baseLink.isActive">{{ content.chooseBase }}</a>
+    <a mat-tab-link
+       [routerLink]="['choose-flavours']"
+       routerLinkActive #flavoursLink="routerLinkActive"
+       [active]="flavoursLink.isActive">{{ content.chooseFlavour }}</a>
+    <a mat-tab-link
+       [routerLink]="['payment']"
+       routerLinkActive #paymentLink="routerLinkActive"
+       [active]="paymentLink.isActive">{{ content.payment }}</a>
+  </nav>
+  <router-outlet></router-outlet>
+</section>

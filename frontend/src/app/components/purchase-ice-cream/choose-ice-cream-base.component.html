@@ -1,0 +1,25 @@
+<form #creamBaseForm="ngForm" class="ice-cream-form">
+  <div class="form-error" *ngIf="creamBaseForm.submitted && creamBaseForm.invalid">
+    {{ content.formErroAlert }}
+  </div>
+  <h2>{{ content.welcomeNote }}</h2>
+  <p>{{ content.welcomeNote1 }}</p>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Who is buying?</mat-label>
+    <mat-select name="userName" [(ngModel)]="purchaseDetails.userName" required>
+      <mat-option *ngFor="let user of users" [value]="user.userSeqNum">
+        {{ user.userName }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <fieldset>
+    <legend>Choose an ice cream base</legend>
+    <mat-radio-group name="base" [(ngModel)]="purchaseDetails.base" required>
+      <mat-radio-button *ngFor="let base of bases" [value]="base">
+        {{ base }}
+      </mat-radio-button>
+    </mat-radio-group>
+  </fieldset>
+</form>

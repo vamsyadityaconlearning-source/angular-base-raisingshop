@@ -1,5 +1,14 @@
-<button mat-raised-button (click)="navigateToProductCreate()" color="primary">
-  New Product
-</button>
+<div class="admin-toolbar">
+  <mat-form-field appearance="outline" class="admin-section">
+    <mat-label>Admin Section</mat-label>
+    <mat-select [(ngModel)]="adminSection">
+      <mat-option value="Product Registration">Product Registration</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <button mat-raised-button (click)="navigateToProductCreate()" color="primary">
+    New Product
+  </button>
+</div>
 
 <app-product-read></app-product-read>

@@ -1,0 +1,19 @@
+.chart-card {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px;
+  background: #fff;
+}
+
+.chart-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  min-height: 360px;
+}

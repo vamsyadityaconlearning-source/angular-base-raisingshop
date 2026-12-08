@@ -1,0 +1,16 @@
+<section class="ice-cream-payment">
+  <div class="checkout-loading" *ngIf="submitting" role="status" aria-live="polite">
+    <mat-spinner diameter="48"></mat-spinner>
+    <span>Processing purchase...</span>
+  </div>
+  <p>{{ content.noteInPayment }}</p>
+  <p class="total">{{ purchaseDetails.paymentAmount | currency }}</p>
+  <div class="payment-actions">
+    <a mat-button routerLink="../choose-base">{{ content.cancel }}</a>
+    <button mat-raised-button color="primary" (click)="submitPayment()" [disabled]="submitting">
+      {{ content.proceedPayment }}
+    </button>
+  </div>
+  <p class="success" *ngIf="response">{{ content.paymentSuccess }}</p>
+  <p class="form-error" *ngIf="error">{{ content.paymentError }}</p>
+</section>

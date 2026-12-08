@@ -1,0 +1,9 @@
+.ice-cream-order {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #173f56;
+}
+
+.ice-cream-order nav {
+  margin-bottom: 24px;
+}

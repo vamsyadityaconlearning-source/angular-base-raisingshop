@@ -1,0 +1,17 @@
+<section class="flavour-selection">
+  <p>{{ content.noteInFlavours }}</p>
+  <p class="form-error" *ngIf="displayError">{{ content.scoopsLimit }}</p>
+  <div class="flavour-grid">
+    <label *ngFor="let flavour of flavours">
+      <input
+        type="number"
+        min="0"
+        [max]="maxScoops"
+        [(ngModel)]="scoops[flavour]"
+        (change)="updateFlavours(flavour)"
+        [disabled]="isDisabled(flavour)"
+      />
+      <span>{{ flavour }}</span>
+    </label>
+  </div>
+</section>

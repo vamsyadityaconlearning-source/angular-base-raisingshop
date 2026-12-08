@@ -1,0 +1,15 @@
+{
+  "welcomeNote": "Welcome to the Ice Cream Shop!",
+  "welcomeNote1": "Who is buying, and what base would you like to have?",
+  "noteInFlavours": "Awesome! Please select the number of scoops of each flavour.",
+  "noteInPayment": "And your total comes to....",
+  "chooseBase": "Choose Base",
+  "chooseFlavour": "Choose Flavours",
+  "payment": "Payment",
+  "cancel": "CANCEL",
+  "proceedPayment": "PROCEED WITH PAYMENT",
+  "formErroAlert": "Please fill all mandatory fields before moving to next selection!",
+  "paymentSuccess": "Payment is success. Thank you for the purchase.",
+  "scoopsLimit": "Only a cup of ice cream can have 4 scoops",
+  "paymentError": "Payment could not be completed. Please try again."
+}

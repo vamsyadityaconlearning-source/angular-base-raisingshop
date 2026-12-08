@@ -36,6 +36,15 @@ import { ProductDeleteComponent } from './components/product/product-delete/prod
 import { PurchaseProductComponent } from './components/purchase-product/purchase-product.component';
 import { FinalizePurchaseComponent } from './components/finalize-purchase/finalize-purchase.component';
 import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
+import { MatTabsModule } from '@angular/material/tabs';
+import { MatButtonToggleModule } from '@angular/material/button-toggle';
+import { PurchasePerformanceComponent } from './components/purchase-performance/purchase-performance.component';
+import { MatSelectModule } from '@angular/material/select';
+import { MatRadioModule } from '@angular/material/radio';
+import { PurchaseIceCreamComponent } from './components/purchase-ice-cream/purchase-ice-cream.component';
+import { ChooseIceCreamBaseComponent } from './components/purchase-ice-cream/choose-ice-cream-base.component';
+import { ChooseIceCreamFlavoursComponent } from './components/purchase-ice-cream/choose-ice-cream-flavours.component';
+import { IceCreamPaymentComponent } from './components/purchase-ice-cream/ice-cream-payment.component';
 
 registerLocaleData(localePt);
 
@@ -53,6 +62,11 @@ registerLocaleData(localePt);
     ProductDeleteComponent,
     PurchaseProductComponent,
     FinalizePurchaseComponent,
+    PurchasePerformanceComponent,
+    PurchaseIceCreamComponent,
+    ChooseIceCreamBaseComponent,
+    ChooseIceCreamFlavoursComponent,
+    IceCreamPaymentComponent,
   ],
   imports: [
     BrowserModule,
@@ -72,6 +86,10 @@ registerLocaleData(localePt);
     MatTableModule,
     MatPaginatorModule,
     MatSortModule,
+    MatTabsModule,
+    MatButtonToggleModule,
+    MatSelectModule,
+    MatRadioModule,
   ],
   providers: [{
     provide: LOCALE_ID,

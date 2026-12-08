@@ -1,0 +1,37 @@
+.ice-cream-form {
+  max-width: 640px;
+  margin: 24px auto;
+  display: grid;
+  gap: 16px;
+}
+
+.ice-cream-form h2,
+.ice-cream-form p {
+  margin: 0;
+  text-align: center;
+}
+
+.ice-cream-form mat-form-field {
+  width: min(100%, 320px);
+  justify-self: center;
+}
+
+.ice-cream-form fieldset {
+  display: grid;
+  gap: 12px;
+  border: 0;
+  padding: 0;
+}
+
+.ice-cream-form mat-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-error {
+  color: #b00020;
+  background: #ffebee;
+  padding: 12px;
+  border-radius: 4px;
+}

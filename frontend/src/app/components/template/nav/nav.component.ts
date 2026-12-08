@@ -10,8 +10,10 @@ import { HeaderService } from '../header/header.service';
 })
 export class NavComponent implements OnInit {
   navigationItems = [
-    { label: 'Products', route: '/products', icon: 'storefront' },
-    { label: 'Purchase Product', route: '/', icon: 'shopping_cart' }
+    { label: 'Admin', route: '/products', icon: 'storefront' },
+    { label: 'Purchase Product', route: '/', icon: 'shopping_cart' },
+    { label: 'Purchase Performance', route: '/purchase-performance', icon: 'analytics' },
+    { label: 'Purchase Ice cream', route: '/purchase-ice-cream', icon: 'icecream' }
   ];
 
   constructor(private router: Router, private headerService: HeaderService) {
@@ -28,7 +30,9 @@ export class NavComponent implements OnInit {
         if (selectedItem) {
           this.headerService.headerData = {
             ...this.headerService.headerData,
-            icon: selectedItem.icon
+            title: selectedItem.label,
+            icon: selectedItem.icon,
+            routeUrl: selectedItem.route
           };
         }
       });

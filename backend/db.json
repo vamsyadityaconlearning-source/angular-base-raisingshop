@@ -42,5 +42,236 @@
       "id": 7,
       "image": "http://localhost:3000/images/tv.jpg"
     }
-  ]
+  ],
+  "purchases": [
+    {
+      "id": 1,
+      "productId": 1,
+      "quantity": 2,
+      "totalPrice": 11.78,
+      "purchaseDate": "2026-06-01T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "productId": 3,
+      "quantity": 1,
+      "totalPrice": 1520.89,
+      "purchaseDate": "2026-06-01T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "productId": 5,
+      "quantity": 3,
+      "totalPrice": 322.98,
+      "purchaseDate": "2026-06-01T10:30:00Z"
+    },
+    {
+      "id": 4,
+      "productId": 1,
+      "quantity": 2,
+      "totalPrice": 11.78,
+      "purchaseDate": "2026-07-01T10:30:00Z"
+    },
+    {
+      "id": 5,
+      "productId": 3,
+      "quantity": 1,
+      "totalPrice": 1520.89,
+      "purchaseDate": "2026-07-01T10:30:00Z"
+    },
+    {
+      "id": 6,
+      "productId": 5,
+      "quantity": 3,
+      "totalPrice": 322.98,
+      "purchaseDate": "2026-08-01T10:30:00Z"
+    },
+    {
+      "id": 7,
+      "productId": 2,
+      "quantity": 1,
+      "totalPrice": 7000.89,
+      "purchaseDate": "2026-01-01T10:30:00Z"
+    },
+    {
+      "id": 8,
+      "productId": 4,
+      "quantity": 5,
+      "totalPrice": 7.5,
+      "purchaseDate": "2026-02-01T10:30:00Z"
+    },
+    {
+      "id": 9,
+      "productId": 6,
+      "quantity": 2,
+      "totalPrice": 301.52,
+      "purchaseDate": "2026-03-01T10:30:00Z"
+    },
+    {
+      "id": 10,
+      "productId": 7,
+      "quantity": 1,
+      "totalPrice": 3500.89,
+      "purchaseDate": "2026-04-01T10:30:00Z"
+    },
+    {
+      "id": 11,
+      "productId": 1,
+      "quantity": 4,
+      "totalPrice": 23.56,
+      "purchaseDate": "2026-05-01T10:30:00Z"
+    },
+    {
+      "id": 12,
+      "productId": 3,
+      "quantity": 2,
+      "totalPrice": 3041.78,
+      "purchaseDate": "2026-09-01T10:30:00Z"
+    },
+    {
+      "id": 13,
+      "productId": 5,
+      "quantity": 1,
+      "totalPrice": 107.66,
+      "purchaseDate": "2026-10-01T10:30:00Z"
+    },
+    {
+      "id": 14,
+      "productId": 4,
+      "quantity": 8,
+      "totalPrice": 12,
+      "purchaseDate": "2026-11-01T10:30:00Z"
+    },
+    {
+      "id": 15,
+      "productId": 2,
+      "quantity": 1,
+      "totalPrice": 7000.89,
+      "purchaseDate": "2026-12-01T10:30:00Z"
+    },
+    {
+      "id": 16,
+      "productId": 4,
+      "quantity": 3,
+      "totalPrice": 4.5,
+      "purchaseDate": "2026-01-15T10:30:00Z"
+    },
+    {
+      "id": 17,
+      "productId": 5,
+      "quantity": 2,
+      "totalPrice": 215.32,
+      "purchaseDate": "2026-02-15T10:30:00Z"
+    },
+    {
+      "id": 18,
+      "productId": 1,
+      "quantity": 5,
+      "totalPrice": 29.45,
+      "purchaseDate": "2026-03-15T10:30:00Z"
+    },
+    {
+      "id": 19,
+      "productId": 6,
+      "quantity": 3,
+      "totalPrice": 452.28,
+      "purchaseDate": "2026-04-15T10:30:00Z"
+    },
+    {
+      "id": 20,
+      "productId": 3,
+      "quantity": 1,
+      "totalPrice": 1520.89,
+      "purchaseDate": "2026-05-15T10:30:00Z"
+    },
+    {
+      "id": 21,
+      "productId": 7,
+      "quantity": 2,
+      "totalPrice": 7001.78,
+      "purchaseDate": "2026-06-15T10:30:00Z"
+    },
+    {
+      "id": 22,
+      "productId": 4,
+      "quantity": 6,
+      "totalPrice": 9,
+      "purchaseDate": "2026-07-15T10:30:00Z"
+    },
+    {
+      "id": 23,
+      "productId": 2,
+      "quantity": 1,
+      "totalPrice": 7000.89,
+      "purchaseDate": "2026-08-15T10:30:00Z"
+    },
+    {
+      "id": 24,
+      "productId": 5,
+      "quantity": 4,
+      "totalPrice": 430.64,
+      "purchaseDate": "2026-09-15T10:30:00Z"
+    },
+    {
+      "id": 25,
+      "productId": 6,
+      "quantity": 2,
+      "totalPrice": 301.52,
+      "purchaseDate": "2026-10-15T10:30:00Z"
+    },
+    {
+      "id": 26,
+      "productId": 7,
+      "quantity": 1,
+      "totalPrice": 3500.89,
+      "purchaseDate": "2026-11-15T10:30:00Z"
+    },
+    {
+      "id": 27,
+      "productId": 1,
+      "quantity": 10,
+      "totalPrice": 58.90,
+      "purchaseDate": "2026-12-15T10:30:00Z"
+    }
+  ],
+  "iceCreamPurchases": [],
+  "iceCreamConfig": {
+    "iceCreamBaseCosts": {
+      "Cup": 3,
+      "CakeCone": 3,
+      "SugarCone": 3,
+      "WaffleCone": 4
+    },
+    "iceCreamScoopCosts": {
+      "1": 2,
+      "2": 3,
+      "3": 3.50,
+      "4": 3.80
+    },
+    "maxScoops": 4,
+    "apiHeaders": {
+      "Content-Type": "application/json",
+      "Accept": "text/plain"
+    },
+    "users": [
+      {
+        "userSeqNum": 1,
+        "userName": "User1",
+        "userId": "user1",
+        "userAuthCd": "auth1"
+      },
+      {
+        "userSeqNum": 2,
+        "userName": "User2",
+        "userId": "user2",
+        "userAuthCd": "auth2"
+      },
+      {
+        "userSeqNum": 3,
+        "userName": "User3",
+        "userId": "user3",
+        "userAuthCd": "auth3"
+      }
+    ]
+  }
 }

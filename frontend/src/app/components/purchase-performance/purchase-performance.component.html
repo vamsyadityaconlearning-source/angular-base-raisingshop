@@ -1,0 +1,33 @@
+<mat-tab-group (selectedTabChange)="onTabChange($event)">
+  <mat-tab label="Total Purchases by Month">
+    <div class="chart-card">
+      <div class="chart-controls">
+        <span>Chart type:</span>
+        <mat-button-toggle-group
+          [value]="countChartType"
+          (change)="setCountChartType($event.value)"
+        >
+          <mat-button-toggle value="bar">Bar</mat-button-toggle>
+          <mat-button-toggle value="line">Line</mat-button-toggle>
+        </mat-button-toggle-group>
+      </div>
+      <svg #countChart class="chart"></svg>
+    </div>
+  </mat-tab>
+
+  <mat-tab label="Total Money Spent by Month">
+    <div class="chart-card">
+      <div class="chart-controls">
+        <span>Chart type:</span>
+        <mat-button-toggle-group
+          [value]="spendChartType"
+          (change)="setSpendChartType($event.value)"
+        >
+          <mat-button-toggle value="bar">Bar</mat-button-toggle>
+          <mat-button-toggle value="line">Line</mat-button-toggle>
+        </mat-button-toggle-group>
+      </div>
+      <svg #spendChart class="chart"></svg>
+    </div>
+  </mat-tab>
+</mat-tab-group>
