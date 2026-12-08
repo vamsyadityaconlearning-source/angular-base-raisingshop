@@ -1,0 +1,17 @@
+<mat-sidenav-container class="container">
+  <mat-sidenav
+    class="sidenav"
+    mode="side"
+    opened
+  >
+    <mat-nav-list class="nav-list">
+      <a mat-list-item *ngFor="let item of navigationItems" [routerLink]="item.route">
+        <i class="material-icons">{{ item.icon }}</i>
+        {{ item.label }}
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+  <mat-sidenav-content class="content">
+    <router-outlet></router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>

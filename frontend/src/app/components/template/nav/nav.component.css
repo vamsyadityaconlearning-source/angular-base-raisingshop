@@ -1,0 +1,23 @@
+.container {
+    height: 100%;
+}
+
+.sidenav {
+    background-color: #f38259;
+    width: 220px;
+}
+
+.sidenav a {
+    color: #FFF;
+}
+
+.sidenav i {
+    padding-right: 10px;
+}
+
+.content {
+    height: 100%;
+    overflow: auto;
+    padding: 16px;
+    background-color: #FFF;
+}

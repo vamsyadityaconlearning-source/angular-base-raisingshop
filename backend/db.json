@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Black Pen",
+      "price": "5.89",
+      "image": "http://localhost:3000/images/black-pen.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Laptop Pro",
+      "price": "7000.89",
+      "image": "http://localhost:3000/images/mac-pro.jpg"
+    },
+    {
+      "id": 3,
+      "name": "DummySung D20+ Ultra",
+      "price": "1520.89",
+      "image": "http://localhost:3000/images/phone.jpg"
+    },
+    {
+      "name": "Black pencil",
+      "price": "1.50",
+      "id": 4,
+      "image": "http://localhost:3000/images/black-pencil.jpg"
+    },
+    {
+      "name": "Head phones",
+      "price": "1.50",
+      "id": 5,
+      "image": "http://localhost:3000/images/headphone.jpg"
+    },
+    {
+      "name": "Speakers",
+      "price": "1.50",
+      "id": 6,
+      "image": "http://localhost:3000/images/speakers.jpg"
+    },
+    {
+      "name": "TV",
+      "price": "1.50",
+      "id": 7,
+      "image": "http://localhost:3000/images/tv.jpg"
+    }
+  ]
+}

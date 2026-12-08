@@ -1,0 +1,24 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.product-card {
+  overflow: hidden;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: contain;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 -16px -16px;
+  padding: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
