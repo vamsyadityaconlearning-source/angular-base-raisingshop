@@ -1,0 +1,66 @@
+<div class="checkout-loading" *ngIf="isSubmitting" role="status" aria-live="polite">
+  <mat-spinner diameter="48"></mat-spinner>
+  <span>Processing purchase...</span>
+</div>
+
+<div class="checkout-layout" *ngIf="product as selectedProduct">
+  <section class="checkout-details">
+    <h1>Finalize Purchase</h1>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Product</mat-label>
+      <input matInput [value]="selectedProduct.name" disabled />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Price</mat-label>
+      <input
+        matInput
+        [value]="selectedProduct.price | currency: 'USD' : 'symbol' : '1.2-2' : 'en-US'"
+        disabled
+      />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Purchase method</mat-label>
+      <input matInput value="Credit card" disabled />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Quantity</mat-label>
+      <input
+        matInput
+        type="number"
+        min="1"
+        step="1"
+        [value]="quantity"
+        (input)="updateQuantity($event)"
+      />
+    </mat-form-field>
+
+    <mat-form-field appearance="fill">
+      <mat-label>Total price</mat-label>
+      <input
+        matInput
+        [value]="totalPrice | currency: 'USD' : 'symbol' : '1.2-2' : 'en-US'"
+        disabled
+      />
+    </mat-form-field>
+
+    <button
+      mat-raised-button
+      color="primary"
+      type="button"
+      [disabled]="isSubmitting"
+      (click)="submitPurchase()"
+    >
+      Submit
+    </button>
+  </section>
+
+  <img
+    class="product-image"
+    [src]="selectedProduct.image"
+    [alt]="selectedProduct.name"
+  />
+</div>

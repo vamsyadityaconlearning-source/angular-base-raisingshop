@@ -6,12 +6,17 @@ import { Routes, RouterModule } from "@angular/router";
 import { ProductCrudComponent } from "./views/product-crud/product-crud.component";
 import { ProductCreateComponent } from './components/product/product-create/product-create.component';
 import { PurchaseProductComponent } from './components/purchase-product/purchase-product.component';
+import { FinalizePurchaseComponent } from './components/finalize-purchase/finalize-purchase.component';
 
 
 const routes: Routes = [
   {
     path: "",
     component: PurchaseProductComponent
+  },
+  {
+    path: "finalize-purchase/:id",
+    component: FinalizePurchaseComponent
   },
   {
     path: "products",

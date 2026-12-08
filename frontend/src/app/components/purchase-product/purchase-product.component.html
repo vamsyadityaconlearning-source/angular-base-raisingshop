@@ -1,9 +1,13 @@
 <section class="product-grid">
   <mat-card class="product-card" *ngFor="let product of products">
     <img mat-card-image [src]="product.image" [alt]="product.name" />
-    <mat-card-footer class="product-footer">
+    <a
+      mat-card-footer
+      class="product-footer"
+      [routerLink]="['/finalize-purchase', product.id]"
+    >
       <span>{{ product.name }}</span>
       <span>{{ product.price | currency: "USD" : "symbol" : "1.2-2" : "en-US" }}</span>
-    </mat-card-footer>
+    </a>
   </mat-card>
 </section>

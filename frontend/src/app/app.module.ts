@@ -34,6 +34,8 @@ import { ForDirective } from './directives/for.directive';
 import { ProductUpdateComponent } from './components/product/product-update/product-update.component';
 import { ProductDeleteComponent } from './components/product/product-delete/product-delete.component';
 import { PurchaseProductComponent } from './components/purchase-product/purchase-product.component';
+import { FinalizePurchaseComponent } from './components/finalize-purchase/finalize-purchase.component';
+import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 
 registerLocaleData(localePt);
 
@@ -50,6 +52,7 @@ registerLocaleData(localePt);
     ProductUpdateComponent,
     ProductDeleteComponent,
     PurchaseProductComponent,
+    FinalizePurchaseComponent,
   ],
   imports: [
     BrowserModule,
@@ -59,6 +62,7 @@ registerLocaleData(localePt);
     MatSidenavModule,
     MatListModule,
     MatCardModule,
+    MatProgressSpinnerModule,
     MatButtonModule,
     MatSnackBarModule,
     HttpClientModule,

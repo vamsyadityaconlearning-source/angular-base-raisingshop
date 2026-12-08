@@ -26,19 +26,19 @@
     },
     {
       "name": "Head phones",
-      "price": "1.50",
+      "price": "107.66",
       "id": 5,
       "image": "http://localhost:3000/images/headphone.jpg"
     },
     {
       "name": "Speakers",
-      "price": "1.50",
+      "price": "150.76",
       "id": 6,
       "image": "http://localhost:3000/images/speakers.jpg"
     },
     {
       "name": "TV",
-      "price": "1.50",
+      "price": "3500.89",
       "id": 7,
       "image": "http://localhost:3000/images/tv.jpg"
     }
