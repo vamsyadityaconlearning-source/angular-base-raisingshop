@@ -1,0 +1,47 @@
+<section class="travel-options" *ngIf="context && search">
+  <mat-card class="search-summary">
+    <mat-card-title>{{ context.label }}</mat-card-title>
+    <mat-card-content>
+      <span>
+        <strong>{{ context.isHotel ? "Location:" : "Origin:" }}</strong>
+        {{ search.origin }}
+      </span>
+      <span *ngIf="!context.isHotel">
+        <strong>Destination:</strong> {{ search.destination }}
+      </span>
+      <span>
+        <strong>{{ context.isHotel ? "Check-in:" : "Date:" }}</strong>
+        {{ search.date | date: "MMM d, yyyy" }}
+      </span>
+      <span><strong>Trip:</strong> {{ search.tripType }}</span>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-button type="button" (click)="editSearch()">Edit</button>
+    </mat-card-actions>
+  </mat-card>
+
+  <p *ngIf="!route">No options were found for this search.</p>
+
+  <section class="option-grid">
+    <mat-card class="option-card" *ngFor="let option of options">
+      <mat-card-content>
+        <h2>{{ option.name }}</h2>
+        <p>{{ option.code }}</p>
+        <p *ngIf="option.details">{{ option.details }}</p>
+      </mat-card-content>
+      <mat-card-footer>
+        <button
+          mat-button
+          type="button"
+          class="option-footer"
+          (click)="selectOption(option)"
+        >
+          <span>
+            {{ option.duration }} {{ option.durationUnit }}
+          </span>
+          <span>{{ getOptionPrice(option) | currency: "USD" }}</span>
+        </button>
+      </mat-card-footer>
+    </mat-card>
+  </section>
+</section>

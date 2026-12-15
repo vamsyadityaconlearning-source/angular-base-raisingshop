@@ -9,6 +9,7 @@ export class IceCreamApplicationService {
   private config?: IceCreamConfig;
   private content?: { [key: string]: string };
   private purchaseDetails?: PurchaseDetails;
+  private activeOrderId?: number;
 
   constructor(private http: HttpClient) {}
 
@@ -48,6 +49,14 @@ export class IceCreamApplicationService {
       this.purchaseDetails = new PurchaseDetails();
     }
     return this.purchaseDetails;
+  }
+
+  setActiveOrderId(orderId: number): void {
+    this.activeOrderId = orderId;
+  }
+
+  getActiveOrderId(): number | undefined {
+    return this.activeOrderId;
   }
 
   submitPayment(details: PaymentDetails): Observable<any> {

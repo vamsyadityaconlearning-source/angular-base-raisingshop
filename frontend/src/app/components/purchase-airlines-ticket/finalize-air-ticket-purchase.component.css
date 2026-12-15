@@ -1,0 +1,20 @@
+.finalize-ticket {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1,
+button,
+mat-spinner,
+.success {
+  grid-column: 1 / -1;
+}
+
+.success {
+  color: #087f23;
+  font-weight: 600;
+}

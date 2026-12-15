@@ -1,0 +1,56 @@
+<section class="ticket-search" *ngIf="context">
+  <h1>{{ context.label }}</h1>
+
+  <mat-form-field appearance="outline">
+    <mat-label>{{ context.isHotel ? "Location" : "Origin" }}</mat-label>
+    <mat-select [(ngModel)]="search.origin">
+      <mat-option *ngFor="let origin of originOptions" [value]="origin">
+        {{ origin }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" *ngIf="!context.isHotel">
+    <mat-label>Destination</mat-label>
+    <mat-select [(ngModel)]="search.destination">
+      <mat-option
+        *ngFor="let destination of destinationOptions"
+        [value]="destination"
+      >
+        {{ destination }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>{{ context.isHotel ? "Check-in date" : "Travel date" }}</mat-label>
+    <input matInput [matDatepicker]="travelDate" [(ngModel)]="search.date" />
+    <mat-datepicker-toggle matSuffix [for]="travelDate"></mat-datepicker-toggle>
+    <mat-datepicker #travelDate></mat-datepicker>
+  </mat-form-field>
+
+  <mat-radio-group aria-label="Trip type" [(ngModel)]="search.tripType">
+    <mat-radio-button
+      [value]="context.isHotel ? 'One Stay' : 'One Way'"
+    >
+      {{ context.isHotel ? "One Stay" : "One Way" }}
+    </mat-radio-button>
+    <mat-radio-button
+      [value]="context.isHotel ? 'Two Stay' : 'Two Way'"
+    >
+      {{ context.isHotel ? "Two Stay" : "Two Way" }}
+    </mat-radio-button>
+  </mat-radio-group>
+
+  <p class="error" *ngIf="loadError">{{ loadError }}</p>
+
+  <button
+    mat-raised-button
+    color="primary"
+    type="button"
+    [disabled]="!canSearch || loadingRoutes"
+    (click)="searchOptions()"
+  >
+    Search
+  </button>
+</section>

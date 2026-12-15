@@ -1,0 +1,24 @@
+.travel-options {
+  padding: 24px;
+}
+
+.search-summary mat-card-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.option-footer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px;
+}

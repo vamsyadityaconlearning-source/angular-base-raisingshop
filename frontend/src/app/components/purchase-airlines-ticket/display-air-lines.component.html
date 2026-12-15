@@ -1,0 +1,36 @@
+<section class="air-lines" *ngIf="search">
+  <mat-card class="search-summary">
+    <mat-card-title>Air Ticket Search</mat-card-title>
+    <mat-card-content>
+      <span><strong>Origin:</strong> {{ search.origin }}</span>
+      <span><strong>Destination:</strong> {{ search.destination }}</span>
+      <span><strong>Date:</strong> {{ search.date | date: "MMM d, yyyy" }}</span>
+      <span><strong>Trip:</strong> {{ search.tripType }}</span>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-button type="button" (click)="editSearch()">Edit</button>
+    </mat-card-actions>
+  </mat-card>
+
+  <p *ngIf="!route">No flights were found for this route.</p>
+
+  <section class="flight-grid">
+    <mat-card class="flight-card" *ngFor="let flight of flights">
+      <mat-card-content>
+        <h2>{{ flight.airline }}</h2>
+        <p>Flight {{ flight.flightNumber }}</p>
+      </mat-card-content>
+      <mat-card-footer>
+        <button
+          mat-button
+          type="button"
+          class="flight-footer"
+          (click)="selectFlight(flight)"
+        >
+          <span>{{ flight.durationInHours }} hours</span>
+          <span>{{ getFlightPrice(flight) | currency: "USD" }}</span>
+        </button>
+      </mat-card-footer>
+    </mat-card>
+  </section>
+</section>

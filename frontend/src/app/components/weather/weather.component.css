@@ -1,0 +1,237 @@
+.weather-page {
+  min-height: calc(100vh - 140px);
+  padding: 24px;
+  background: #edf3f5;
+  color: #163445;
+}
+
+.weather-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(24, 52, 67, 0.08);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.breadcrumb-icon {
+  color: #f5b400;
+  font-size: 24px;
+}
+
+.location-select {
+  width: 220px;
+}
+
+.forecast-tabs {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 32px;
+  padding-top: 12px;
+  border-top: 1px solid #dde7eb;
+}
+
+.forecast-tabs span {
+  padding: 8px 0;
+  color: #607785;
+}
+
+.forecast-tabs .active {
+  color: #163445;
+  border-bottom: 3px solid #f5b400;
+  font-weight: 600;
+}
+
+.weather-status,
+.weather-error {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.weather-error {
+  color: #b00020;
+}
+
+.weather-content {
+  margin-top: 24px;
+}
+
+.current-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(460px, 2fr);
+  gap: 20px;
+}
+
+.current-card,
+.hourly-card {
+  background: #123646;
+  color: #ffffff;
+}
+
+.current-card {
+  padding: 24px;
+}
+
+.updated {
+  color: #a7bbc5;
+  font-size: 13px;
+}
+
+.current-main {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 16px;
+  margin: 36px 0;
+}
+
+.weather-icon {
+  font-size: 28px;
+}
+
+.weather-icon.large {
+  font-size: 56px;
+}
+
+.temperature {
+  font-size: 64px;
+  line-height: 1;
+}
+
+.current-main div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.weather-advisory {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+.weather-advisory span {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  background: #f5b400;
+  color: #123646;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.hourly-card {
+  padding: 20px;
+}
+
+.hourly-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.hourly-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.hourly-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 8px;
+  background: #1c4253;
+  border-radius: 8px;
+}
+
+.hourly-temperature {
+  font-size: 28px;
+}
+
+h2 {
+  margin: 28px 0 16px;
+}
+
+.conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.conditions-grid mat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  background: #123646;
+  color: #ffffff;
+}
+
+.conditions-grid strong {
+  font-size: 22px;
+}
+
+.month-section {
+  margin-top: 32px;
+}
+
+.month-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.month-heading h2 {
+  margin-bottom: 0;
+}
+
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.day-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 14px 8px;
+  background: #123646;
+  color: #ffffff;
+  text-align: center;
+}
+
+.day-temperature {
+  font-size: 24px;
+}
+
+@media (max-width: 900px) {
+  .current-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conditions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hourly-list {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  }
+}

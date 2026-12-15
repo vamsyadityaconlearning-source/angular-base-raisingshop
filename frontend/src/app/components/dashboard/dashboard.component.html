@@ -1,0 +1,38 @@
+<section class="dashboard">
+  <button
+    mat-raised-button
+    color="primary"
+    type="button"
+    [disabled]="!canCompletePurchase"
+    (click)="completePurchase()"
+  >
+    Complete the purchase
+  </button>
+
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Select</th>
+        <th scope="col">Order ID</th>
+        <th scope="col">Status</th>
+        <th scope="col">Purchase Type</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let order of orders">
+        <td>
+          <input
+            type="radio"
+            name="selectedOrder"
+            [value]="order.orderId"
+            [(ngModel)]="selectedOrderId"
+            [attr.aria-label]="'Select order ' + order.orderId"
+          />
+        </td>
+        <td>{{ order.orderId }}</td>
+        <td>{{ order.status }}</td>
+        <td>{{ order.type }}</td>
+      </tr>
+    </tbody>
+  </table>
+</section>

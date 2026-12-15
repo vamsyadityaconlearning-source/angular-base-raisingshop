@@ -5,6 +5,7 @@
       mat-card-footer
       class="product-footer"
       [routerLink]="['/finalize-purchase', product.id]"
+      [queryParams]="{ orderId: orderId }"
     >
       <span>{{ product.name }}</span>
       <span>{{ product.price | currency: "USD" : "symbol" : "1.2-2" : "en-US" }}</span>

@@ -1,0 +1,13 @@
+.passenger-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1,
+button {
+  grid-column: 1 / -1;
+}

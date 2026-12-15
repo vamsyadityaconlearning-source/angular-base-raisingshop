@@ -273,5 +273,341 @@
         "userAuthCd": "auth3"
       }
     ]
-  }
+  },
+  "busRoutes": [
+    {
+      "id": 1,
+      "origin": "New York",
+      "destination": "Boston",
+      "options": [
+        {
+          "code": "BUS100",
+          "name": "Metro Bus",
+          "duration": 4,
+          "durationUnit": "hours",
+          "price": 45,
+          "departureTime": "08:00",
+          "details": "Express service"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "origin": "Chicago",
+      "destination": "Detroit",
+      "options": [
+        {
+          "code": "BUS200",
+          "name": "City Connect",
+          "duration": 5,
+          "durationUnit": "hours",
+          "price": 55,
+          "departureTime": "10:00",
+          "details": "Direct service"
+        }
+      ]
+    }
+  ],
+  "trainRoutes": [
+    {
+      "id": 1,
+      "origin": "New York",
+      "destination": "Washington",
+      "options": [
+        {
+          "code": "TR100",
+          "name": "Atlantic Rail",
+          "duration": 3,
+          "durationUnit": "hours",
+          "price": 90,
+          "departureTime": "09:00",
+          "details": "High-speed train"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "origin": "Chicago",
+      "destination": "St. Louis",
+      "options": [
+        {
+          "code": "TR200",
+          "name": "Central Rail",
+          "duration": 5,
+          "durationUnit": "hours",
+          "price": 110,
+          "departureTime": "11:00",
+          "details": "Intercity train"
+        }
+      ]
+    }
+  ],
+  "cruiseRoutes": [
+    {
+      "id": 1,
+      "origin": "Miami",
+      "destination": "Bahamas",
+      "options": [
+        {
+          "code": "CR100",
+          "name": "Ocean Explorer",
+          "duration": 4,
+          "durationUnit": "days",
+          "price": 650,
+          "departureTime": "16:00",
+          "details": "Island cruise"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "origin": "Seattle",
+      "destination": "Alaska",
+      "options": [
+        {
+          "code": "CR200",
+          "name": "Northern Lights",
+          "duration": 7,
+          "durationUnit": "days",
+          "price": 980,
+          "departureTime": "18:00",
+          "details": "Alaska voyage"
+        }
+      ]
+    }
+  ],
+  "hotelBookings": [
+    {
+      "id": 1,
+      "origin": "New York",
+      "options": [
+        {
+          "code": "HOT100",
+          "name": "Central Park Hotel",
+          "duration": 1,
+          "durationUnit": "night",
+          "price": 180,
+          "details": "Standard room"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "origin": "Miami",
+      "options": [
+        {
+          "code": "HOT200",
+          "name": "Ocean View Hotel",
+          "duration": 1,
+          "durationUnit": "night",
+          "price": 220,
+          "details": "Sea view room"
+        }
+      ]
+    }
+  ],
+  "weatherForecasts": [
+    {
+      "location": "New York",
+      "month": "2026-12",
+      "current": { "temperature": 4, "feelsLike": 1, "condition": "Light rain", "high": 5, "low": -3, "humidity": 93, "windSpeed": 20, "pressure": 100.3, "visibility": 2.8, "sunrise": "7:43 AM", "sunset": "4:44 PM" },
+      "monthlyForecast": { "baseTemperature": 7, "conditionSequence": ["Light rain", "Cloudy", "Sunny", "Cloudy", "Rain"], "temperatureOffsets": [0, -1, 1, -2, 2, 0], "precipitationSequence": [70, 40, 10, 35, 80] }
+    },
+    {
+      "location": "Los Angeles",
+      "month": "2026-12",
+      "current": { "temperature": 15, "feelsLike": 14, "condition": "Sunny", "high": 18, "low": 10, "humidity": 55, "windSpeed": 9, "pressure": 101.4, "visibility": 14, "sunrise": "6:52 AM", "sunset": "4:48 PM" },
+      "monthlyForecast": { "baseTemperature": 15, "conditionSequence": ["Sunny", "Partly cloudy", "Sunny", "Cloudy"], "temperatureOffsets": [0, 1, -1, 2, 0], "precipitationSequence": [5, 15, 10, 25] }
+    },
+    {
+      "location": "Chicago",
+      "month": "2026-12",
+      "current": { "temperature": 4, "feelsLike": 0, "condition": "Snow", "high": 6, "low": -2, "humidity": 82, "windSpeed": 24, "pressure": 100.5, "visibility": 5.2, "sunrise": "7:14 AM", "sunset": "4:23 PM" },
+      "monthlyForecast": { "baseTemperature": 4, "conditionSequence": ["Snow", "Cloudy", "Light rain", "Sunny"], "temperatureOffsets": [0, -2, 1, -1, 2], "precipitationSequence": [75, 45, 60, 10] }
+    },
+    {
+      "location": "Miami",
+      "month": "2026-12",
+      "current": { "temperature": 24, "feelsLike": 26, "condition": "Partly cloudy", "high": 27, "low": 21, "humidity": 72, "windSpeed": 14, "pressure": 101.2, "visibility": 12, "sunrise": "6:59 AM", "sunset": "5:34 PM" },
+      "monthlyForecast": { "baseTemperature": 24, "conditionSequence": ["Partly cloudy", "Sunny", "Rain", "Cloudy"], "temperatureOffsets": [0, 1, -1, 2], "precipitationSequence": [30, 10, 65, 20] }
+    },
+    {
+      "location": "Dallas",
+      "month": "2026-12",
+      "current": { "temperature": 12, "feelsLike": 10, "condition": "Cloudy", "high": 15, "low": 7, "humidity": 63, "windSpeed": 17, "pressure": 101.0, "visibility": 10, "sunrise": "7:25 AM", "sunset": "5:18 PM" },
+      "monthlyForecast": { "baseTemperature": 12, "conditionSequence": ["Cloudy", "Sunny", "Rain", "Partly cloudy"], "temperatureOffsets": [0, 2, -1, 1], "precipitationSequence": [25, 10, 55, 20] }
+    },
+    {
+      "location": "Seattle",
+      "month": "2026-12",
+      "current": { "temperature": 8, "feelsLike": 5, "condition": "Rain", "high": 10, "low": 4, "humidity": 88, "windSpeed": 18, "pressure": 100.7, "visibility": 6.5, "sunrise": "7:55 AM", "sunset": "4:19 PM" },
+      "monthlyForecast": { "baseTemperature": 8, "conditionSequence": ["Rain", "Cloudy", "Light rain", "Sunny"], "temperatureOffsets": [0, -1, 1, -2], "precipitationSequence": [80, 45, 65, 15] }
+    },
+    {
+      "location": "San Francisco",
+      "month": "2026-12",
+      "current": { "temperature": 13, "feelsLike": 12, "condition": "Cloudy", "high": 15, "low": 9, "humidity": 74, "windSpeed": 21, "pressure": 101.5, "visibility": 9, "sunrise": "7:21 AM", "sunset": "4:48 PM" },
+      "monthlyForecast": { "baseTemperature": 13, "conditionSequence": ["Cloudy", "Sunny", "Partly cloudy", "Rain"], "temperatureOffsets": [0, 1, -1, 2], "precipitationSequence": [30, 10, 20, 55] }
+    },
+    {
+      "location": "Denver",
+      "month": "2026-12",
+      "current": { "temperature": 2, "feelsLike": -3, "condition": "Snow", "high": 4, "low": -5, "humidity": 67, "windSpeed": 26, "pressure": 100.8, "visibility": 4.1, "sunrise": "7:17 AM", "sunset": "4:39 PM" },
+      "monthlyForecast": { "baseTemperature": 2, "conditionSequence": ["Snow", "Sunny", "Cloudy", "Light rain"], "temperatureOffsets": [0, -2, 2, -1], "precipitationSequence": [70, 10, 30, 50] }
+    },
+    {
+      "location": "Boston",
+      "month": "2026-12",
+      "current": { "temperature": 6, "feelsLike": 2, "condition": "Cloudy", "high": 8, "low": 0, "humidity": 78, "windSpeed": 22, "pressure": 100.9, "visibility": 7.5, "sunrise": "7:10 AM", "sunset": "4:17 PM" },
+      "monthlyForecast": { "baseTemperature": 6, "conditionSequence": ["Cloudy", "Rain", "Sunny", "Snow"], "temperatureOffsets": [0, -1, 2, -2], "precipitationSequence": [35, 75, 10, 60] }
+    },
+    {
+      "location": "Houston",
+      "month": "2026-12",
+      "current": { "temperature": 17, "feelsLike": 18, "condition": "Partly cloudy", "high": 20, "low": 13, "humidity": 69, "windSpeed": 16, "pressure": 101.1, "visibility": 11, "sunrise": "7:13 AM", "sunset": "5:24 PM" },
+      "monthlyForecast": { "baseTemperature": 17, "conditionSequence": ["Partly cloudy", "Sunny", "Rain", "Cloudy"], "temperatureOffsets": [0, 2, -1, 1], "precipitationSequence": [25, 10, 60, 35] }
+    },
+    {
+      "location": "Detroit",
+      "month": "2026-12",
+      "current": { "temperature": 3, "feelsLike": -1, "condition": "Snow", "high": 5, "low": -3, "humidity": 85, "windSpeed": 23, "pressure": 100.6, "visibility": 4.8, "sunrise": "7:56 AM", "sunset": "5:02 PM" },
+      "monthlyForecast": { "baseTemperature": 3, "conditionSequence": ["Snow", "Cloudy", "Sunny", "Light rain"], "temperatureOffsets": [0, -2, 2, -1], "precipitationSequence": [70, 40, 10, 55] }
+    },
+    {
+      "location": "Washington",
+      "month": "2026-12",
+      "current": { "temperature": 8, "feelsLike": 6, "condition": "Light rain", "high": 10, "low": 2, "humidity": 80, "windSpeed": 15, "pressure": 101.0, "visibility": 8.2, "sunrise": "7:23 AM", "sunset": "4:47 PM" },
+      "monthlyForecast": { "baseTemperature": 8, "conditionSequence": ["Light rain", "Cloudy", "Sunny", "Rain"], "temperatureOffsets": [0, -1, 2, 1], "precipitationSequence": [65, 35, 10, 75] }
+    },
+    {
+      "location": "St. Louis",
+      "month": "2026-12",
+      "current": { "temperature": 6, "feelsLike": 3, "condition": "Cloudy", "high": 9, "low": 1, "humidity": 76, "windSpeed": 19, "pressure": 100.9, "visibility": 7.8, "sunrise": "7:16 AM", "sunset": "4:40 PM" },
+      "monthlyForecast": { "baseTemperature": 6, "conditionSequence": ["Cloudy", "Sunny", "Rain", "Snow"], "temperatureOffsets": [0, 2, -1, -2], "precipitationSequence": [30, 10, 65, 55] }
+    },
+    {
+      "location": "Bahamas",
+      "month": "2026-12",
+      "current": { "temperature": 26, "feelsLike": 28, "condition": "Sunny", "high": 29, "low": 23, "humidity": 70, "windSpeed": 18, "pressure": 101.3, "visibility": 15, "sunrise": "6:39 AM", "sunset": "5:23 PM" },
+      "monthlyForecast": { "baseTemperature": 26, "conditionSequence": ["Sunny", "Partly cloudy", "Rain", "Sunny"], "temperatureOffsets": [0, 1, -1, 2], "precipitationSequence": [10, 25, 60, 15] }
+    },
+    {
+      "location": "Alaska",
+      "month": "2026-12",
+      "current": { "temperature": 0, "feelsLike": -6, "condition": "Snow", "high": 2, "low": -7, "humidity": 84, "windSpeed": 29, "pressure": 100.4, "visibility": 3.5, "sunrise": "9:35 AM", "sunset": "3:07 PM" },
+      "monthlyForecast": { "baseTemperature": 0, "conditionSequence": ["Snow", "Cloudy", "Light rain", "Sunny"], "temperatureOffsets": [0, -3, 2, -1], "precipitationSequence": [75, 40, 55, 10] }
+    }
+  ],
+  "airRoutes": [
+    {
+      "id": 1,
+      "origin": "New York",
+      "destination": "Los Angeles",
+      "distance": 2451,
+      "flights": [
+        {
+          "flightNumber": "AN100",
+          "durationInHours": 6,
+          "departureTime": "08:00",
+          "airline": "Angular Airlines",
+          "price": 350.00
+        },
+        {
+          "flightNumber": "AN101",
+          "durationInHours": 3.5,
+          "departureTime": "09:00",
+          "airline": "Java Airlines",
+          "price": 250.00
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "origin": "Chicago",
+      "destination": "Miami",
+      "distance": 1187,
+      "flights": [
+        {
+          "flightNumber": "AN200",
+          "durationInHours": 3,
+          "departureTime": "10:00",
+          "airline": "Dotnet Airlines",
+          "price": 200.00
+        },
+        {
+          "flightNumber": "AN201",
+          "durationInHours": 2.5,
+          "departureTime": "11:00",
+          "airline": "SQL Airlines",
+          "price": 180.00
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "origin": "Dallas",
+      "destination": "Seattle",
+      "distance": 1670,
+      "flights": [
+        {
+          "flightNumber": "AN300",
+          "durationInHours": 4,
+          "departureTime": "12:00",
+          "airline": "Python Airlines",
+          "price": 300.00
+        },
+        {
+          "flightNumber": "AN301",
+          "durationInHours": 3.5,
+          "departureTime": "13:00",
+          "airline": "Ruby Airlines",
+          "price": 280.00
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "origin": "San Francisco",
+      "destination": "Denver",
+      "distance": 1256,
+      "flights": [
+        {
+          "flightNumber": "AN400",
+          "durationInHours": 2.5,
+          "departureTime": "14:00",
+          "airline": "Mainframes Airlines",
+          "price": 220.00
+        },
+        {
+          "flightNumber": "AN401",
+          "durationInHours": 2,
+          "departureTime": "15:00",
+          "airline": "C++ Airlines",
+          "price": 200.00
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "origin": "Boston",
+      "destination": "Houston",
+      "distance": 1618,
+      "flights": [
+        {
+          "flightNumber": "AN500",
+          "durationInHours": 4,
+          "departureTime": "16:00",
+          "airline": "JavaScript Airlines",
+          "price": 280.00
+        },
+        {
+          "flightNumber": "AN501",
+          "durationInHours": 3.5,
+          "departureTime": "17:00",
+          "airline": "PHP Airlines",
+          "price": 260.00
+        }
+      ]
+    }
+  ]
 }

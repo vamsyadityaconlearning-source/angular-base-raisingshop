@@ -45,6 +45,18 @@ import { PurchaseIceCreamComponent } from './components/purchase-ice-cream/purch
 import { ChooseIceCreamBaseComponent } from './components/purchase-ice-cream/choose-ice-cream-base.component';
 import { ChooseIceCreamFlavoursComponent } from './components/purchase-ice-cream/choose-ice-cream-flavours.component';
 import { IceCreamPaymentComponent } from './components/purchase-ice-cream/ice-cream-payment.component';
+import { DashboardComponent } from './components/dashboard/dashboard.component';
+import { MatDatepickerModule } from '@angular/material/datepicker';
+import { MatNativeDateModule } from '@angular/material/core';
+import { PurchaseAirlinesTicketComponent } from './components/purchase-airlines-ticket/purchase-airlines-ticket.component';
+import { DisplayAirLinesComponent } from './components/purchase-airlines-ticket/display-air-lines.component';
+import { EnterPassengerDetailsComponent } from './components/purchase-airlines-ticket/enter-passenger-details.component';
+import { FinalizeAirTicketPurchaseComponent } from './components/purchase-airlines-ticket/finalize-air-ticket-purchase.component';
+import { PurchaseTravelTicketComponent } from './components/travel-booking/purchase-travel-ticket.component';
+import { DisplayTravelOptionsComponent } from './components/travel-booking/display-travel-options.component';
+import { EnterTravelPassengerDetailsComponent } from './components/travel-booking/enter-travel-passenger-details.component';
+import { FinalizeTravelPurchaseComponent } from './components/travel-booking/finalize-travel-purchase.component';
+import { WeatherComponent } from './components/weather/weather.component';
 
 registerLocaleData(localePt);
 
@@ -67,6 +79,16 @@ registerLocaleData(localePt);
     ChooseIceCreamBaseComponent,
     ChooseIceCreamFlavoursComponent,
     IceCreamPaymentComponent,
+    DashboardComponent,
+    PurchaseAirlinesTicketComponent,
+    DisplayAirLinesComponent,
+    EnterPassengerDetailsComponent,
+    FinalizeAirTicketPurchaseComponent,
+    PurchaseTravelTicketComponent,
+    DisplayTravelOptionsComponent,
+    EnterTravelPassengerDetailsComponent,
+    FinalizeTravelPurchaseComponent,
+    WeatherComponent,
   ],
   imports: [
     BrowserModule,
@@ -90,6 +112,8 @@ registerLocaleData(localePt);
     MatButtonToggleModule,
     MatSelectModule,
     MatRadioModule,
+    MatDatepickerModule,
+    MatNativeDateModule,
   ],
   providers: [{
     provide: LOCALE_ID,

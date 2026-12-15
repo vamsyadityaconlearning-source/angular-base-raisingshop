@@ -3,6 +3,7 @@ import { ActivatedRoute, Router } from "@angular/router";
 import { HeaderService } from "../template/header/header.service";
 import { Product } from "../product/product.model";
 import { ProductService } from "../product/product.service";
+import { PurchaseOrderService } from "../purchase-order.service";
 
 @Component({
   selector: "app-finalize-purchase",
@@ -19,6 +20,7 @@ export class FinalizePurchaseComponent implements OnDestroy, OnInit {
     private route: ActivatedRoute,
     private router: Router,
     private productService: ProductService,
+    private purchaseOrderService: PurchaseOrderService,
     headerService: HeaderService
   ) {
     headerService.headerData = {
@@ -72,6 +74,12 @@ export class FinalizePurchaseComponent implements OnDestroy, OnInit {
 
     this.isSubmitting = true;
     this.submissionTimer = window.setTimeout(() => {
+      const orderId = Number(
+        this.route.snapshot.queryParamMap.get("orderId")
+      );
+      if (Number.isInteger(orderId) && orderId > 0) {
+        this.purchaseOrderService.completeOrder(orderId);
+      }
       this.productService.showMessage("Purchase completed successfully!");
       this.router.navigate(["/"]);
     }, 2000);

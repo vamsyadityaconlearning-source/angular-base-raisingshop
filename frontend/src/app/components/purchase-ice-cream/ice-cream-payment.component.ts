@@ -1,6 +1,7 @@
 import { Component, OnDestroy, OnInit } from "@angular/core";
 import { Subscription } from "rxjs";
 import { IceCreamApplicationService } from "./application.service";
+import { PurchaseOrderService } from "../purchase-order.service";
 import {
   IceCreamConfig,
   PaymentDetails,
@@ -22,7 +23,10 @@ export class IceCreamPaymentComponent implements OnInit, OnDestroy {
   private submissionTimer?: number;
   private submission?: Subscription;
 
-  constructor(private applicationService: IceCreamApplicationService) {
+  constructor(
+    private applicationService: IceCreamApplicationService,
+    private purchaseOrderService: PurchaseOrderService
+  ) {
     this.content = applicationService.getContent();
     this.config = applicationService.getConfig();
     this.purchaseDetails = applicationService.getPurchaseDetails();
@@ -75,6 +79,10 @@ export class IceCreamPaymentComponent implements OnInit, OnDestroy {
         () => {
           this.response = true;
           this.submitting = false;
+          const orderId = this.applicationService.getActiveOrderId();
+          if (orderId !== undefined) {
+            this.purchaseOrderService.completeOrder(orderId);
+          }
         },
         () => {
           this.error = true;

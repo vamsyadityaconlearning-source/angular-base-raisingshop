@@ -1,0 +1,116 @@
+<section class="weather-page">
+  <header class="weather-header">
+    <div class="breadcrumb">
+      <span class="breadcrumb-icon">☀</span>
+      <span>Weather</span>
+      <span>/</span>
+      <span>{{ selectedLocation || "Select location" }}</span>
+    </div>
+
+    <mat-form-field appearance="outline" class="location-select">
+      <mat-label>Location</mat-label>
+      <mat-select
+        [ngModel]="selectedLocation"
+        (ngModelChange)="changeLocation($event)"
+      >
+        <mat-option *ngFor="let location of locations" [value]="location">
+          {{ location }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <nav class="forecast-tabs" aria-label="Weather forecast views">
+      <span class="active">Current</span>
+      <span>Hourly</span>
+      <span>7 Days</span>
+      <span>14 Days</span>
+      <span>Month</span>
+    </nav>
+  </header>
+
+  <p class="weather-status" *ngIf="loading">Loading weather forecast...</p>
+  <p class="weather-error" *ngIf="loadError">{{ loadError }}</p>
+
+  <section class="weather-content" *ngIf="!loading && current as weather">
+    <div class="current-grid">
+      <mat-card class="current-card">
+        <div class="updated">Updated 5 minutes ago</div>
+        <div class="current-main">
+          <span class="weather-icon large">
+            {{ weatherIcon(weather.condition) }}
+          </span>
+          <span class="temperature">{{ weather.temperature }}°C</span>
+          <div>
+            <strong>{{ weather.condition }}</strong>
+            <span>Feels {{ weather.feelsLike }}°</span>
+            <span>H: {{ weather.high }}° &nbsp; L: {{ weather.low }}°</span>
+          </div>
+        </div>
+        <div class="weather-advisory">
+          <span>!</span>
+          <p>Weather conditions can change quickly. Plan travel accordingly.</p>
+        </div>
+      </mat-card>
+
+      <mat-card class="hourly-card">
+        <div class="hourly-heading">
+          <strong>Hourly</strong>
+          <span>Full 24 hours →</span>
+        </div>
+        <div class="hourly-list">
+          <div class="hourly-item" *ngFor="let hour of hourlyForecast">
+            <strong>{{ hour.time }}</strong>
+            <span class="weather-icon">{{ hour.icon }}</span>
+            <span class="hourly-temperature">{{ hour.temperature }}°</span>
+            <span>{{ hour.precipitation }}% rain</span>
+          </div>
+        </div>
+      </mat-card>
+    </div>
+
+    <h2>Today's Conditions</h2>
+    <section class="conditions-grid">
+      <mat-card>
+        <span>Wind</span>
+        <strong>{{ weather.windSpeed }} km/h</strong>
+      </mat-card>
+      <mat-card>
+        <span>Pressure</span>
+        <strong>{{ weather.pressure }} kPa</strong>
+      </mat-card>
+      <mat-card>
+        <span>Humidity</span>
+        <strong>{{ weather.humidity }}%</strong>
+      </mat-card>
+      <mat-card>
+        <span>Visibility</span>
+        <strong>{{ weather.visibility }} km</strong>
+      </mat-card>
+      <mat-card>
+        <span>Sunrise</span>
+        <strong>{{ weather.sunrise }}</strong>
+      </mat-card>
+      <mat-card>
+        <span>Sunset</span>
+        <strong>{{ weather.sunset }}</strong>
+      </mat-card>
+    </section>
+
+    <section class="month-section">
+      <div class="month-heading">
+        <h2>{{ monthLabel }} Forecast</h2>
+        <span>Monthly outlook</span>
+      </div>
+      <div class="month-grid">
+        <mat-card class="day-card" *ngFor="let day of monthlyForecast">
+          <strong>{{ day.weekday }} {{ day.dayNumber }}</strong>
+          <span class="weather-icon">{{ day.icon }}</span>
+          <span class="day-temperature">{{ day.temperature }}°C</span>
+          <span>{{ day.condition }}</span>
+          <span>H {{ day.high }}° / L {{ day.low }}°</span>
+          <span>{{ day.precipitation }}% rain</span>
+        </mat-card>
+      </div>
+    </section>
+  </section>
+</section>

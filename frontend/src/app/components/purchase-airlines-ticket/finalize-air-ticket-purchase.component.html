@@ -1,0 +1,78 @@
+<section class="finalize-ticket" *ngIf="search && passenger && flight">
+  <h1>Finalize Air Ticket Purchase</h1>
+
+  <mat-form-field appearance="outline">
+    <mat-label>First name</mat-label>
+    <input matInput [value]="passenger.firstName" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Last name</mat-label>
+    <input matInput [value]="passenger.lastName" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Middle name</mat-label>
+    <input matInput [value]="passenger.middleName" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Travel card</mat-label>
+    <input matInput [value]="passenger.travelCard" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Number of baggages</mat-label>
+    <input matInput [value]="passenger.numberOfBaggages" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Air line</mat-label>
+    <input matInput [value]="flight.airline" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Origin</mat-label>
+    <input matInput [value]="search.origin" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Destination</mat-label>
+    <input matInput [value]="search.destination" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Trip type</mat-label>
+    <input matInput [value]="search.tripType" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Duration</mat-label>
+    <input matInput [value]="flight.durationInHours + ' hours'" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Total price</mat-label>
+    <input matInput [value]="totalPrice | currency: 'USD'" disabled />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Purchase method</mat-label>
+    <input matInput value="Credit card" disabled />
+  </mat-form-field>
+
+  <button
+    mat-raised-button
+    color="primary"
+    type="button"
+    [disabled]="purchasing || purchaseComplete"
+    (click)="purchase()"
+  >
+    Purchase
+  </button>
+
+  <mat-spinner *ngIf="purchasing" diameter="40"></mat-spinner>
+  <p class="success" *ngIf="purchaseComplete">
+    Air ticket purchased successfully
+  </p>
+</section>

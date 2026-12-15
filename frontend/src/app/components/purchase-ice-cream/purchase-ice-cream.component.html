@@ -2,14 +2,17 @@
   <nav mat-tab-nav-bar aria-label="Ice cream purchase steps">
     <a mat-tab-link
        [routerLink]="['choose-base']"
+       queryParamsHandling="preserve"
        routerLinkActive #baseLink="routerLinkActive"
        [active]="baseLink.isActive">{{ content.chooseBase }}</a>
     <a mat-tab-link
        [routerLink]="['choose-flavours']"
+       queryParamsHandling="preserve"
        routerLinkActive #flavoursLink="routerLinkActive"
        [active]="flavoursLink.isActive">{{ content.chooseFlavour }}</a>
     <a mat-tab-link
        [routerLink]="['payment']"
+       queryParamsHandling="preserve"
        routerLinkActive #paymentLink="routerLinkActive"
        [active]="paymentLink.isActive">{{ content.payment }}</a>
   </nav>

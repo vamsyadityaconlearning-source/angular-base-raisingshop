@@ -1,0 +1,51 @@
+<section class="ticket-search">
+  <h1>Purchase Air Tickets</h1>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Origin</mat-label>
+    <mat-select [(ngModel)]="search.origin">
+      <mat-option *ngFor="let origin of originOptions" [value]="origin">
+        {{ origin }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Destination</mat-label>
+    <mat-select [(ngModel)]="search.destination">
+      <mat-option
+        *ngFor="let destination of destinationOptions"
+        [value]="destination"
+      >
+        {{ destination }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Travel date</mat-label>
+    <input matInput [matDatepicker]="travelDate" [(ngModel)]="search.date" />
+    <mat-datepicker-toggle matSuffix [for]="travelDate"></mat-datepicker-toggle>
+    <mat-datepicker #travelDate></mat-datepicker>
+  </mat-form-field>
+
+  <mat-radio-group
+    aria-label="Trip type"
+    [(ngModel)]="search.tripType"
+  >
+    <mat-radio-button value="One Way">One Way</mat-radio-button>
+    <mat-radio-button value="Two Way">Two Way</mat-radio-button>
+  </mat-radio-group>
+
+  <p class="error" *ngIf="loadError">{{ loadError }}</p>
+
+  <button
+    mat-raised-button
+    color="primary"
+    type="button"
+    [disabled]="!canSearch || loadingRoutes"
+    (click)="searchFlights()"
+  >
+    Search
+  </button>
+</section>
